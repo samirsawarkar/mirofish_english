@@ -1,6 +1,4 @@
-"""
-API路由模块
-"""
+"""HTTP API blueprints."""
 
 from flask import Blueprint
 
